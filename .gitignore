@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.DS_Store
+postgres_data/
+minio_data/
